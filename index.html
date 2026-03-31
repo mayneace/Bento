@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Bento Class</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+      :root {
+        /* ## Colors */
+
+        --Purple-100: hsl(254, 88%, 90%);
+        --Purple-500: hsl(256, 67%, 59%);
+
+        --Yellow-100: hsl(31, 66%, 93%);
+        --Yellow-500: hsl(39, 100%, 71%);
+
+        --White: hsl(0, 0%, 100%);
+        --Black: hsl(0, 0%, 7%);
+      }
+    </style>
+  </head>
+  <body
+    class="flex flex-col w-full max-w-[375px] h-[2600] m-auto bg-[var(--Purple-100)]/50 gap-[30px] font-[DM_Sans] md:max-w-[1638px] md:relative md:m-full"
+  >
+    <section class="md:hidden">
+      <div
+        class="flex flex-col items-center gap-[40px] w-[350px] h-[320px] bg-[var(--Purple-500)] mt-[50px] rounded-[10px] p-[30px]"
+      >
+        <h1
+          class="font-medium text-[var(--White)] text-[40px] text-center leading-[45px] tracking-[2px] w-[250px]"
+        >
+          Social Media <span class="text-[var(--Yellow-500)]">10x</span>
+          <span class="italic">Faster</span>
+          with AI
+        </h1>
+
+        <div class="flex flex-col items-center gap-[1px]">
+          <img
+            src="/bento-grid-main/assets/images/illustration-five-stars.webp"
+            alt=""
+            width="200px"
+          />
+
+          <p
+            class="font-medium text-[var(--White)] text-[18px] text-center leading-[45px]"
+          >
+            Over 4,000 5-star reviews
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- ================================================= -->
+    <div
+      class="md:w-[1630px] md:h-[1100px] md:flex md:items-center md:gap-[20px]"
+    >
+      <div
+        class="md:flex md:flex-col md:gap-[20px] md:mt-[60px] md:block hidden"
+      >
+        <section
+          class="bg-[var(--Yellow-100)] rounded-[12px] py-[20px] flex flex-col justify-center items-start gap-[40px] px-[20px] w-[350px] h-[500px]"
+        >
+          <h2
+            class="text-[60px] font-medium text-left leading-[25px] text-[var(--Black)] tracking-[-2px] md:leading-[50px]"
+          >
+            Create and schedule content
+            <span class="text-[var(--Purple-500)] italic">quicker</span>.
+          </h2>
+
+          <img
+            src="/bento-grid-main/assets/images/illustration-create-post.webp"
+            alt=""
+            width="250px"
+          />
+        </section>
+
+        <section
+          class="flex flex-col items-start w-[350px] h-[500px] gap-[40px] px-[20px] rounded-[12px] bg-[var(--Yellow-500)] py-[25px]"
+        >
+          <h2
+            class="font-medium text-[var(--Black)] text-[60px] text-start leading-[50px] w-[300px] tracking-[-2px]"
+          >
+            Write your content using AI.
+          </h2>
+
+          <img
+            src="/bento-grid-main/assets/images/illustration-ai-content.webp"
+            alt=""
+            width="260px"
+          />
+        </section>
+      </div>
+      <!-- ============ -->
+      <div
+        class="md:flex md:flex-col gap-[20px] relative m-auto overflow-hidden"
+      >
+        <div class="md:flex">
+          <div class="w-[830px] h-[720px] md:block hidden">
+            <section class="w-[830px] h-[400px] flex flex-col gap-[10px]">
+              <div
+                class="flex flex-col items-center gap-[40px] w-[820px] h-[320px] bg-[var(--Purple-500)] mt-[50px] rounded-[10px] p-[40px]"
+              >
+                <h1
+                  class="font-medium text-[var(--White)] text-[70px] text-center leading-[65px] tracking-[2px] w-[550px]"
+                >
+                  Social Media <span class="text-[var(--Yellow-500)]">10x</span>
+                  <span class="italic">Faster</span>
+                  with AI
+                </h1>
+
+                <div class="flex flex-col items-center gap-[1px]">
+                  <img
+                    src="/bento-grid-main/assets/images/illustration-five-stars.webp"
+                    alt=""
+                    width="200px"
+                  />
+
+                  <p
+                    class="font-medium text-[var(--White)] text-[18px] text-center leading-[45px]"
+                  >
+                    Over 4,000 5-star reviews
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <div class="flex gap-[20px]">
+              <section
+                class="flex flex-col gap-[20px] w-[400px] h-[300px] bg-[var(--White)] rounded-[10px] p-[10px]"
+              >
+                <img
+                  src="/bento-grid-main/assets/images/illustration-multiple-platforms.webp"
+                  alt=""
+                />
+
+                <p
+                  class="font-medium text-[var(--Black)] text-[45px] text-start leading-[40px] pl-[5px] w-[300px]"
+                >
+                  Manage multiple accounts and platforms.
+                </p>
+              </section>
+
+              <section>
+                <div
+                  class="flex flex-col w-[400px] h-[300px] gap-[20px] p-[10px] rounded-[10px] bg-[var(--Yellow-500)] relative overflow-hidden"
+                >
+                  <h2
+                    class="font-medium text-[var(--Black)] text-[45px] text-start leading-[40px] pl-[10px] w-[300px]"
+                  >
+                    Maintain a consistent posting schedule.
+                  </h2>
+
+                  <img
+                    src="/bento-grid-main/assets/images/illustration-consistent-schedule.webp"
+                    alt=""
+                    class="pl-[10px] absolute top-[170px]"
+                    width="370px"
+                  />
+                </div>
+              </section>
+            </div>
+          </div>
+          <!-- ====== -->
+          <section>
+            <div
+              class="flex flex-col items-center w-[450px] h-[650px] gap-[20px] p-[10px] rounded-[10px] bg-[var(--Purple-500)]/20 py-[25px] mt-[50px] md:block hidden"
+            >
+              <h2
+                class="font-medium text-[var(--Black)] text-[45px] text-start leading-[40px] pl-[20px] w-[300px]"
+              >
+                Schedule to social media.
+              </h2>
+
+              <img
+                src="/bento-grid-main/assets/images/illustration-schedule-posts.webp"
+                alt=""
+                class="p-[20px]"
+              />
+              <p
+                class="font-medium text-[var(--Black)] text-[26px] text-start leading-[25px] w-[290px] pl-[20px] pt-[10px]"
+              >
+                Optimize post timings to publish content at the perfect time for
+                your audience
+              </p>
+            </div>
+          </section>
+        </div>
+        <!-- ========= -->
+        <div class="flex gap-[20px] m-auto">
+          <section
+            class="md:flex md:flex-col w-[400px] h-[300px] md:gap-[1px] rounded-[10px] bg-[var(--White)] p-[30px] md:block hidden"
+          >
+            <h2 class="font-medium text-[var(--Black)] text-[65px] text-start">
+              >56%
+            </h2>
+
+            <p class="font-normal text-[var(--Black)] text-[26px] text-start">
+              faster audience growth
+            </p>
+
+            <img
+              src="/bento-grid-main/assets/images/illustration-audience-growth.webp"
+              alt=""
+              width="300px"
+            />
+          </section>
+
+          <section
+            class="md:flex items-center w-[880px] h-[300px] gap-[30px] p-[10px] rounded-[10px] bg-[var(--Purple-500)] pl-[30px] py-[25px] md:block hidden"
+          >
+            <img
+              src="/bento-grid-main/assets/images/illustration-grow-followers.webp"
+              alt=""
+              width="290px"
+            />
+
+            <h2
+              class="font-medium text-[var(--White)] text-[55px] text-start leading-[60px] w-[600px] pt-[20px]"
+            >
+              Grow followers with non-stop content.
+            </h2>
+          </section>
+        </div>
+      </div>
+    </div>
+    <!-- =================================================================== -->
+    <section
+      class="flex flex-col gap-[20px] w-[350px] h-[170px] bg-[var(--White)] rounded-[10px] p-[10px] md:hidden"
+    >
+      <img
+        src="/bento-grid-main/assets/images/illustration-multiple-platforms.webp"
+        alt=""
+      />
+
+      <p
+        class="font-medium text-[var(--Black)] text-[25px] text-start leading-[25px] pl-[5px]"
+      >
+        Manage multiple accounts and platforms.
+      </p>
+    </section>
+
+    <section class="md:hidden">
+      <div
+        class="flex flex-col w-[350px] h-[220px] gap-[20px] p-[10px] rounded-[10px] bg-[var(--Yellow-500)]"
+      >
+        <h2
+          class="font-medium text-[var(--Black)] text-[25px] text-start leading-[25px] pl-[10px]"
+        >
+          Maintain a consistent posting schedule.
+        </h2>
+
+        <img
+          src="/bento-grid-main/assets/images/illustration-consistent-schedule.webp"
+          alt=""
+          class="pl-[10px]"
+          width="200px"
+          height="200px"
+        />
+      </div>
+    </section>
+
+    <section class="md:hidden">
+      <div
+        class="flex flex-col items-center w-[350px] h-[480px] gap-[20px] p-[10px] rounded-[10px] bg-[var(--Purple-500)]/20 py-[25px]"
+      >
+        <h2
+          class="font-medium text-[var(--Black)] text-[25px] text-center leading-[25px]"
+        >
+          Schedule to social media.
+        </h2>
+
+        <img
+          src="/bento-grid-main/assets/images/illustration-schedule-posts.webp"
+          alt=""
+        />
+        <p
+          class="font-medium text-[var(--Black)] text-[16px] text-center leading-[20px] w-[250px]"
+        >
+          Optimize post timings to publish content at the perfect time for your
+          audience
+        </p>
+      </div>
+    </section>
+
+    <section
+      class="flex flex-col items-center w-[350px] h-[360px] gap-[30px] p-[10px] rounded-[10px] bg-[var(--Purple-500)] py-[25px] md:hidden"
+    >
+      <img
+        src="/bento-grid-main/assets/images/illustration-grow-followers.webp"
+        alt=""
+        width="250px"
+      />
+
+      <h2
+        class="font-medium text-[var(--White)] text-[25px] text-center leading-[23px] w-[200px]"
+      >
+        Grow followers with non-stop content.
+      </h2>
+    </section>
+
+    <section
+      class="flex flex-col items-start w-[350px] h-[180px] gap-[20px] pl-[20px] rounded-[10px] bg-[var(--White)] py-[25px] md:hidden"
+    >
+      <h2
+        class="font-medium text-[var(--Black)] text-[40px] text-start leading-[23px] w-[200px]"
+      >
+        >56%
+      </h2>
+
+      <p
+        class="font-normal text-[var(--Black)] text-[16px] text-start leading-[23px] w-[200px]"
+      >
+        faster audience growth
+      </p>
+
+      <img
+        src="/bento-grid-main/assets/images/illustration-audience-growth.webp"
+        alt=""
+        width="150px"
+      />
+    </section>
+    <!-- ===================================================== -->
+
+    <!-- ============================================================= -->
+    <section
+      class="flex flex-col items-start w-[350px] h-[180px] gap-[20px] pl-[20px] rounded-[10px] bg-[var(--Yellow-100)] py-[25px] md:hidden"
+    >
+      <h2
+        class="font-medium text-[var(--Black)] text-[22px] text-start leading-[18px] w-[230px]"
+      >
+        Create and schedule content
+        <span class="text-[var(--Purple-500)] italic">quicker</span>.
+      </h2>
+
+      <img
+        src="/bento-grid-main/assets/images/illustration-create-post.webp"
+        alt=""
+        width="150px"
+      />
+    </section>
+
+    <section
+      class="flex flex-col items-start w-[350px] h-[300px] gap-[30px] px-[20px] rounded-[10px] bg-[var(--Yellow-500)] py-[25px] mb-[50px] md:hidden"
+    >
+      <h2
+        class="font-medium text-[var(--Black)] text-[22px] text-start leading-[18px] w-[230px]"
+      >
+        Write your content using AI.
+      </h2>
+
+      <img
+        src="/bento-grid-main/assets/images/illustration-ai-content.webp"
+        alt=""
+        width="190px"
+      />
+    </section>
+
+    <!-- <div class="md:order-1 flex flex-col gap-[20px]">
+        <div
+          class="bg-[var(--Yellow-100)] rounded-[12px] py-[20px] flex flex-col justify-center items-start gap-[20px] px-[20px] md:w-[230px] md:h-[350px]"
+        >
+          <p
+            class="text-[30px] font-[DM_Sans] font-medium text-left leading-[25px] text-[var(--Black)] tracking-[-2px] pe-[50px] md:leading-[30px]"
+          >
+            Create and schedule content
+            <span class="text-[var(--Purple-500)] italic">quicker.</span>
+          </p>
+          <img
+            src="/assets/images/illustration-create-post.webp"
+            alt=""
+            class="w-[150px]"
+          />
+        </div>
+
+        <div
+          class="bg-[var(--Yellow-500)] rounded-[12px] py-[20px] flex flex-col justify-center items-start gap-[20px] px-[20px] md:w-[230px] md:h-[350px]"
+        >
+          <p
+            class="text-[30px] font-[DM_Sans] font-medium text-left leading-[25px] text-[var(--Black)] tracking-[-2px] pe-[60px]"
+          >
+            Write your content using AI.
+          </p>
+          <img
+            src="/assets/images/illustration-ai-content.webp"
+            alt=""
+            class="w-[180px]"
+          />
+        </div>
+      </div> -->
+  </body>
+</html>
